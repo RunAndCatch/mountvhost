@@ -1,0 +1,11 @@
+Quiero hacer una aplicacion para usar en la terminal de linux.
+La misma quiero que dandole una carpeta y una url dada, monte en apache un virtualhost que apunte a la carpeta dada y que configure en el archivo host la url
+Totod esto es para poder montar rapidamente entornos de desarrollo
+tambien me gustaria que 
+- me deje un archivo de configuracion  en el directorio para poder cambiar alguna configuracion especifica de este virtual
+- que configure logs separados para cada virtual
+- que le pueda enviar un parametro o no, si es un tipo especifico de app ej wordpress symfony laravel para incluir configuraciones especificas para ese tipo de aplicacion
+
+estoy usando apache2, y php8.4
+
+antes de empezar, tenes alguna duda ?
